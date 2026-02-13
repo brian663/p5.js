@@ -1,0 +1,47 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-image: linear-gradient(to right, rgb(253, 3, 132) , rgb(207, 4, 248));
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+canvas {
+  display: block;
+}
+    body,
+    html {
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      font-family: 'Arial', sans-serif;
+      background: #000;
+    }
+  
+    /* Floating control panel */
+    .control-btn {
+      position: absolute;
+      background-color: rgba(0, 0, 0, 0.5);
+      color: #00ff88;
+      border: 2px solid #00ff88;
+      padding: 12px 24px;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 10px;
+      transition: 0.3s;
+      z-index: 10;
+    }
+  
+    .control-btn:hover {
+      background-color: #00ff88;
+      color: #000;
+      box-shadow: 0 0 20px #00ff88;
+    }
+  
+    /* Responsive adjustments */
+    @media (max-width: 768px) {
+      .control-btn {
+        padding: 10px 20px;
+        font-size: 14px;
+      }
+    }
